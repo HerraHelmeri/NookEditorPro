@@ -1,0 +1,5 @@
+{
+  "name": "Lumina Editor",
+  "description": "A production-grade, Apple-inspired block text editor featuring a distraction-free dark interface, slash commands, and drag-and-drop reordering.",
+  "requestFramePermissions": []
+}
